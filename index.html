@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link href="tyyli.css" rel = 'stylesheet'>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="50">
+<main>
+  <!-- NAVIGOINTIPALKKI -->
+  <nav class="navbar navbar-expand-sm navbar-custom fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#alku">
+        <img src="ducklogo.png" alt="logo" height="40" class="me-2">
+        <span class="brand-text">Duck Company</span>
+      </a>
+      <button class='navbar-toggler custom-toggler' type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" href="#alku">Etusivu</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#yritys">Yrityksemme</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Ankat</a>
+        <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#varikkaat">Värikkäät</a></li>
+        <li><a class="dropdown-item" href="#hillityt">Hillityt</a></li>
+        </ul>
+        </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#videot">Videot</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#yhteys">Ota yhteyttä</a>
+      </li>  
+    </ul>
+    </div>
+    </div>
+  </nav>
+
+<!-- ETUSIVUN SISÄLTÖ-->
+<div id="alku">
+    <!-- Carousel -->
+  <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators/dots -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+  </div>
+  
+  <!-- The slideshow/carousel -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="ankka3.png" alt="värikkäitä ankkoja" class="d-block" style="width:100%">
+      <div class="carousel-caption">
+      <h1 class="hero-title">Ankkoja jokaiselle</h1>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="ankka2.png" alt="Chicago" class="d-block" style="width:100%">
+      <div class="carousel-caption">
+      <h2 class="hero-title">Valitse värisi</h2>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="ankka4.png" alt="New York" class="d-block" style="width:100%">
+      <div class="carousel-caption">
+      <h2 class="hero-title">Ihastu ja keräile</h2>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Left and right controls/icons for carousel -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+  </div>
+
+</div>
+
+<!-- YRITYKSEMME OSION SISÄLTÖ -->
+<div id="yritys">
+
+  <!-- boxi -->
+  <div class="container my-5">
+  <div class="row align-items-center text-center duck-section">
+    
+    <div class="col-12 col-md-4 mb-4 mb-md-0">
+      <img src="kaksiankka.png" alt="Kaksi ankkaa" class="img-fluid duck-img duck-img-left">
+    </div>
+
+    <div class="col-12 col-md-4 duck-text">
+      <h2>Duck Company</h2>
+      <p>
+        Tervetuloa tutustumaan myymälämme laajaan valikoimaan jo tänään!
+        Liikkeestämme löytyy sopiva ankka jokaiselle lapselle. Sijaitsemme
+        Pasilan aseman kupeessa, Ratapihantie 13.
+      </p>
+
+      <p>Auki:</p>
+      <p>su - to 10:30 - 20:00</p>
+      <p>pe - la 10:30 - 22:00</p>
+    </div>
+
+    <div class="col-12 col-md-4 mt-4 mt-md-0">
+      <img src="yksiankka.png" alt="Yksi ankka" class="img-fluid duck-img duck-img-right">
+    </div>
+
+  </div>
+  </div>
+
+  </div>
+
+</div>
+
+
+<!-- ANKAT OSIO VÄRIKKÄÄT -->
+<div id="varikkaat" class="container my-5">
+  <h2 class="text-center mb-4">Suloisia ankkojamme</h2>
+
+  <div class="row">
+
+    <div class="col-12 col-md-3 mb-4 d-flex">
+      <div class="card w-100">
+        <img src="keltainen.png" class="card-img-top" alt="Värikäs ankka">
+        <div class="card-body">
+          <h5 class="card-title">Keltainen ankka</h5>
+          <p class="card-text">
+            Iloinen ja värikäs ankka sopii leikkeihin ja koristeeksi.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4 d-flex">
+      <div class="card w-100">
+        <img src="sininen.png" class="card-img-top" alt="Värikäs ankka">
+        <div class="card-body">
+          <h5 class="card-title">Sininen ankka</h5>
+          <p class="card-text">
+            Rauhallinen mutta näyttävä ankka jokaiselle ankkafanille.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4 d-flex">
+      <div class="card w-100">
+        <img src="pinkki.png" class="card-img-top" alt="Värikäs ankka">
+        <div class="card-body">
+          <h5 class="card-title">Pinkki ankka</h5>
+          <p class="card-text">
+            Suloinen ja pirteä ankka tuo väriä päivään.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4 d-flex">
+      <div class="card w-100">
+        <img src="sateenkaari.png" class="card-img-top" alt="Värikäs ankka">
+        <div class="card-body">
+          <h5 class="card-title">Erikoisankka</h5>
+          <p class="card-text">
+            Hauska erikoismalli, joka erottuu joukosta.
+          </p>
+        </div>
+      </div>
+    </div>
+</div>
+
+<!-- ANKAT OSIO HILLITYT -->
+<div id="hillityt" class="container my-5">
+  <h2 class="text-center mb-4">Hillityt ankat</h2>
+
+  <div id="accordion">
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-bs-toggle="collapse" href="#collapseOne">
+          Valkoinen
+        </a>
+      </div>
+      <div id="collapseOne" class="collapse" data-bs-parent="#accordion">
+        <div class="card-body">
+          <div class="row align-items-center">
+            <div class="col-md-4">
+              <img src="valkoinen.png" class="img-fluid" alt="Valkoinen ankka">
+            </div>
+            <div class="col-md-8">
+              <p>
+                Valkoinen ankka on rauhallinen ja klassinen valinta. Se sopii hyvin
+                lahjaksi tai koristeeksi pehmeän ja selkeän ulkonäkönsä ansiosta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-bs-toggle="collapse" href="#collapseTwo">
+          Beige
+        </a>
+      </div>
+      <div id="collapseTwo" class="collapse" data-bs-parent="#accordion">
+        <div class="card-body">
+          <div class="row align-items-center">
+            <div class="col-md-4">
+              <img src="yksiankka.png" class="img-fluid" alt="Beige ankka">
+            </div>
+            <div class="col-md-8">
+              <p>
+                Beige ankka on lämminhenkinen ja suloinen pehmolelu. Sen hillitty
+                väri tekee siitä helposti sisustukseen sopivan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="card-link" data-bs-toggle="collapse" href="#collapseThree">
+          Ruskea
+        </a>
+      </div>
+      <div id="collapseThree" class="collapse" data-bs-parent="#accordion">
+        <div class="card-body">
+          <div class="row align-items-center">
+            <div class="col-md-4">
+              <img src="ruskea.png" class="img-fluid" alt="Ruskea ankka">
+            </div>
+            <div class="col-md-8">
+              <p>
+                Ruskea ankka on pehmeä ja luonnollisen sävyinen vaihtoehto. Se on
+                persoonallinen mutta silti rauhallinen valinta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- VIDEOT OSION SISÄLTÖ -->
+<div id="videot" class="container my-5">
+  <h2 class="text-center mb-4">Videot</h2>
+
+  <!-- Tabs -->
+  <ul class="nav nav-tabs" id="myTab" role="tablist">
+    <li class="nav-item">
+      <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#video1">Ankka 1</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#video2">Ankka 2</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#video3">Ankka 3</button>
+    </li>
+  </ul>
+
+  <!-- Tab sisältö -->
+  <div class="tab-content mt-3">
+
+    <div class="tab-pane fade show active" id="video1">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/gE9dsk5EnRk?si=IVgYXyKH_-dANlmZ" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="video2">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/n2JwA4Ngbf4?si=QUHAiKTnF6xdPTpO" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="video3">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/zBKRJfKVhfA?si=TItFHlK_On5VASfr" allowfullscreen></iframe>
+      </div>
+    </div>
+
+  </div>
+</div> 
+
+<!-- OTA YHTEYTTÄ OSION SISÄLTÖ -->
+<div id="yhteys" class="container my-5">
+  <h2 class="text-center mb-4">Yhteystiedot</h2>
+
+  <div class="table-responsive">
+    <table class="table table-striped table-hover">
+
+      <thead>
+        <tr>
+          <th>Nimi</th>
+          <th>Tehtävä</th>
+          <th>Sähköposti</th>
+          <th>Puhelin</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Anna Malli</td>
+          <td>Ankkapäällikkö</td>
+          <td>anna@duckcompany.com</td>
+          <td>040 123 4567</td>
+        </tr>
+
+        <tr>
+          <td>Esa Merkki</td>
+          <td>Ankkamestari</td>
+          <td>esa@duckcompany.com</td>
+          <td>040 234 5678</td>
+        </tr>
+
+        <tr>
+          <td>Mikko Mallikas</td>
+          <td>Myyjä</td>
+          <td>mikko@duckcompany.com</td>
+          <td>040 345 6789</td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+<div class="feedback-form mt-5">
+  <h2 class="text-center mb-4">Anna palautetta</h2>
+
+  <form onsubmit="naytaTiedot(); return false;">
+
+    <p>
+      <label for="nimi" class="muoto">Nimi:</label>
+      <input type="text" id="nimi" placeholder="Kirjoita nimesi" required>
+    </p>
+
+    <p>
+      <label for="sahkoposti" class="muoto">Sähköposti:</label>
+      <input type="email" id="sahkoposti" placeholder="sahkoposti@example.com" required>
+    </p>
+
+    <p>
+      <label for="puhelin" class="muoto">Puhelin:</label>
+      <input type="tel" id="puhelin" placeholder="040 123 4567" pattern="\+?[0-9 () \-]+">
+    </p>
+
+    <p>
+      <label for="palaute" class="muoto">Palaute:</label>
+      <textarea id="palaute" rows="4" placeholder="Kirjoita palautteesi..." required></textarea>
+    </p>
+
+    <p class="fw-bold mt-4">Arviosi sivuistamme:</p>
+
+<p class="valinta">
+  <label>
+    <input type="radio" name="arvio" value="Ihan parhaat">
+    Ihan parhaat
+  </label>
+</p>
+
+<p class="valinta">
+  <label>
+    <input type="radio" name="arvio" value="No menettelee">
+    No menettelee
+  </label>
+</p>
+
+<p class="valinta">
+  <label>
+    <input type="radio" name="arvio" value="Käytän jos on pakko">
+    Käytän jos on pakko
+  </label>
+</p>
+
+<p class="fw-bold mt-4">Mitä haluaisit lisää?</p>
+
+<p class="valinta">
+  <label>
+    <input type="checkbox" id="kuvia" value="Kuvia">
+    Kuvia
+  </label>
+</p>
+
+<p class="valinta">
+  <label>
+    <input type="checkbox" id="tarjouksia" value="Tarjouksia">
+    Tarjouksia
+  </label>
+</p>
+
+<p class="valinta">
+  <label>
+    <input type="checkbox" id="uusiaankkoja" value="Uusia ankkoja">
+    Uusia ankkoja
+  </label>
+</p>
+
+    <p>
+      <label for="loysitko" class="muoto">Löysitkö etsimäsi sivuiltamme?</label>
+      <select id="loysitko">
+        <option selected>Valitse...</option>
+        <option>Kyllä</option>
+        <option>Osittain</option>
+        <option>En</option>
+      </select>
+    </p>
+
+    <button type="submit" class="btn btn-warning" >Lähetä</button>
+    <button type="reset" class="btn btn-secondary">Tyhjennä</button>
+
+  </form>
+  <div id="yhteenveto" class="mt-4"></div>
+</div>
+</div>
+<script>
+function naytaTiedot() {
+
+  var nimi = document.getElementById("nimi").value;
+  var sahkoposti = document.getElementById("sahkoposti").value;
+  var puhelin = document.getElementById("puhelin").value;
+  var palaute = document.getElementById("palaute").value;
+
+  // radio
+  var arviot = document.getElementsByName("arvio");
+  var valittuArvio = "";
+  for (var i = 0; i < arviot.length; i++) {
+    if (arviot[i].checked) {
+      valittuArvio = arviot[i].value;
+    }
+  }
+
+  // checkboxit
+  var lisat = [];
+  if (document.getElementById("kuvia").checked) lisat.push("kuvia");
+  if (document.getElementById("tarjouksia").checked) lisat.push("tarjouksia");
+  if (document.getElementById("uusiaankkoja").checked) lisat.push("uusia ankkoja");
+
+  var loysitko = document.getElementById("loysitko").value;
+
+  // tulostus
+  document.getElementById("yhteenveto").innerHTML =
+    "<h3>Kiitos palautteesta " + nimi + "!</h3>" +
+    "<p><b>Sähköposti:</b> " + sahkoposti + "</p>" +
+    "<p><b>Puhelin:</b> " + puhelin + "</p>" +
+    "<p><b>Palaute:</b> " + palaute + "</p>" +
+    "<p><b>Arvio:</b> " + valittuArvio + "</p>" +
+    "<p><b>Lisää toiveita:</b> " + lisat.join(", ") + "</p>" +
+    "<p><b>Löysitkö:</b> " + loysitko + "</p>";
+}
+</script>
+
+</main>
+</body>
+</html>
+

@@ -1,0 +1,248 @@
+/*yleisiä juttuja sisällölle*/
+body {
+  font-family: 'Lato', sans-serif;
+  padding-top: 70px; /* ratkaisee fixed-top ja sisällön päällekkäisyysongelman */
+  position: relative; /*scroll-spylle */
+}
+
+/*logon fontti*/
+.brand-text {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/*NAVIPALKKI*/
+
+.nav-link.active {
+  color: white !important;
+}
+
+/* navigointipalkin fontti*/
+.navbar-nav .nav-link {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+/* taustan väri */
+.navbar-custom {
+    background-color: rgba(251, 216, 90, 0.9);
+}
+
+/* brandin ja tekstin väri */
+.navbar-custom .navbar-brand,
+.navbar-custom .navbar-text{
+    color: rgba(0, 28, 22, 0.8);
+}
+
+/* linkin väri */
+.navbar-custom .navbar-nav .nav-link {
+    color: rgba(0, 30, 27, 0.8);
+}
+
+/* aktiivisen & hover-linkin väri */
+.navbar-custom .nav-item.active .nav-link,
+.navbar-custom .nav-item:hover .nav-link {
+    color: #f4f0ae;
+}
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,102,203, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+/* ETUSIVU OSIO */
+#alku {margin-top: 100px;}
+/*karuselli*/
+/* HERO TEKSTI KARUSELLIN PÄÄLLÄ */
+
+.carousel-caption {
+  top: 80%;
+  transform: translateY(-50%);
+}
+
+.hero-title {
+  font-family: "Lobster Two", sans-serif;
+  font-size: 3rem;
+  color: white;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+.carousel-inner img {
+      width: 100%; /* Set width to 100% */
+      margin: auto;
+      min-height:200px; }
+
+.carousel-control-prev-icon {
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fbd85a' viewBox='0 0 8 8'%3E%3Cpath d='M5.25 0l-4 4 4 4 1.5-1.5-2.5-2.5 2.5-2.5-1.5-1.5z'/%3E%3C/svg%3E");
+	}
+
+	.carousel-control-next-icon {
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fbd85a' viewBox='0 0 8 8'%3E%3Cpath d='M2.75 0l-1.5 1.5 2.5 2.5-2.5 2.5 1.5 1.5 4-4-4-4z'/%3E%3C/svg%3E");
+}
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 1.5rem;
+  }
+}
+
+/*yrityksemme osio */
+#yritys {margin-top: 100px;}
+.duck-section {
+  background-color: #c0956e;
+  padding: 40px 20px;
+}
+
+.duck-text h2 {
+   font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.duck-text p {
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+
+.duck-img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.duck-img-left {
+  border-radius: 80px 0 80px 0;
+}
+
+.duck-img-right {
+  border-radius: 0 80px 0 80px;
+}
+
+/*värikkäät osio */
+#varikkaat {margin-top: 100px;}
+#varikkaat h2 {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+#varikkaat .card {
+  height: 100%;
+}
+
+#varikkaat .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* hillityt osio */
+#hillityt {margin-top: 100px;}
+#hillityt h2 {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+#hillityt .card-header {
+  background-color: rgba(251, 216, 90, 0.9) !important;
+}
+
+#hillityt .card-link {
+  color: rgba(0, 30, 27, 0.8) !important;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+/* VIDEOT TABS - tyyli */
+#videot {margin-top: 100px;}
+#videot h2 {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+#videot .nav-tabs {
+  border-bottom: none;
+  justify-content: center;
+}
+
+#videot .nav-tabs .nav-link {
+  background-color: #f4e3a3;
+  color: rgba(0, 30, 27, 0.8);
+  margin: 0 5px;
+  border-radius: 10px 10px 0 0;
+  font-weight: 600;
+}
+
+#videot .nav-tabs .nav-link.active {
+  background-color: rgba(251, 216, 90, 0.9);
+  color: black !important;
+}
+
+#videot .tab-content {
+  background-color: #f8d95e;
+  padding: 20px;
+  border-radius: 0 10px 10px 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* OTA YHTEYTTÄ OSIO */
+#yhteys {margin-top: 100px;}
+#yhteys thead th {
+  background-color: rgba(251, 216, 90, 0.9) !important;
+  color: rgba(0, 30, 27, 0.8) !important;
+}
+/*palaute osio*/
+.feedback-form {
+  background-color: #fff8dc;
+  padding: 30px;
+  border-radius: 15px;
+  border: 2px solid rgba(251, 216, 90, 0.9);
+
+  max-width: 600px;   /* rajoittaa leveyden */
+  margin: 0 auto;     /* keskittää boksin */
+}
+
+.feedback-form h2 {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+}
+/*lomakkeen labelit */
+/* Lomakkeen labelit ohjeen tavalla */
+label.muoto {
+  display: inline-block;
+  width: 8em;
+  text-align: right;
+  vertical-align: top;
+  margin-right: 10px;
+}
+
+.feedback-form input,
+.feedback-form textarea,
+.feedback-form select {
+  width: 60%;
+  max-width: 400px;
+  display: inline-block;
+}
+
+.feedback-form .valinta input {
+  width: auto;
+  max-width: none;
+  margin-right: 8px;
+}
+
+.feedback-form .valinta label {
+  display: inline-block;
+}
+/* yhteenveto boxi */
+#yhteenveto {
+  background-color: #fff8dc; 
+  border: 2px solid rgba(251, 216, 90, 0.9);
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
