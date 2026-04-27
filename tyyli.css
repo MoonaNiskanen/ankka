@@ -1,7 +1,7 @@
 /*yleisiä juttuja sisällölle*/
 body {
   font-family: 'Lato', sans-serif;
-  padding-top: 70px; /* ratkaisee fixed-top ja sisällön päällekkäisyysongelman */
+  /* padding-top: 70px; /* ratkaisee fixed-top ja sisällön päällekkäisyysongelman, ei muuten ratkaissut :D */
   position: relative; /*scroll-spylle */
 }
 
@@ -50,7 +50,7 @@ body {
 }
 
 /* ETUSIVU OSIO */
-#alku {margin-top: 100px;}
+#alku {margin-top: 0px;}
 /*karuselli*/
 /* HERO TEKSTI KARUSELLIN PÄÄLLÄ */
 
